@@ -33,3 +33,13 @@ and click on 'Done'.**
 
 <img width="675" height="473" alt="image" src="https://github.com/user-attachments/assets/d1075069-d6be-42db-9a26-5dadacebd824" />
 
+**Now get to the 'INSTALLATION DESTINATION' option.**
+
+<img width="678" height="526" alt="image" src="https://github.com/user-attachments/assets/35e1eb44-3361-48e9-94ea-fcadae615052" />
+
+**Select the 'ATA VBOX HARDDISK' and click on 'Done'.**
+
+<img width="683" height="524" alt="image" src="https://github.com/user-attachments/assets/bf2aaf37-41a3-4ee0-92dc-c5eb884a3667" />
+
+**Now click on 'Begin Installation'.**
+
