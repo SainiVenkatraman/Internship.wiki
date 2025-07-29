@@ -43,3 +43,23 @@ and click on 'Done'.**
 
 **Now click on 'Begin Installation'.**
 
+<img width="688" height="506" alt="image" src="https://github.com/user-attachments/assets/5cc67e9f-a0a8-45bd-a5aa-9680aaa87d30" />
+
+**Click on 'ROOT PASSWORD'**
+
+<img width="683" height="507" alt="image" src="https://github.com/user-attachments/assets/292e3a86-5164-4fbe-a86b-4a717c32737f" />
+
+**And set the password. Click on 'Done'.**
+
+<img width="647" height="481" alt="image" src="https://github.com/user-attachments/assets/969c5621-2aeb-41b1-a52d-a179e031ae16" />
+
+**While 2004 packages is installing, we get to the Virtual Box interface.**
+
+<img width="679" height="490" alt="image" src="https://github.com/user-attachments/assets/2e0e2164-b95a-4279-a25c-b117cbc18cb2" />
+
+**In Settings->Go to Network->Choose'Bridge Adapter' and 'Allow All' as shown below(highlighted):**
+
+<img width="719" height="461" alt="image" src="https://github.com/user-attachments/assets/90d17716-588f-442c-9e2c-3d170ccb9902" />
+
+
+
