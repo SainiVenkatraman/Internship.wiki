@@ -29,7 +29,6 @@ and click on 'Done'.**
 <img width="659" height="495" alt="image" src="https://github.com/user-attachments/assets/6d97550c-a68f-4afd-9179-305ecd488721" />
 
 **In 'Base Environment' select 'Server with GUI' option and check on all the Add-ons present in it.**
-
 **Click 'Done'**
 
 <img width="675" height="473" alt="image" src="https://github.com/user-attachments/assets/d1075069-d6be-42db-9a26-5dadacebd824" />
