@@ -18,3 +18,8 @@ downloaded through browsing and click start.
 **Next click on 'DATE & TIME' option**
 
 <img width="552" height="433" alt="image" src="https://github.com/user-attachments/assets/a5746caf-c129-4625-b054-3be5d92a028b" />
+
+**Now Select your location to set your time zone(as of now it is kolkata,Aisa)
+and click on 'Done'.**
+
+
