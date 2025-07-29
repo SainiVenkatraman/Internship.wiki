@@ -61,5 +61,16 @@ and click on 'Done'.**
 
 <img width="719" height="461" alt="image" src="https://github.com/user-attachments/assets/90d17716-588f-442c-9e2c-3d170ccb9902" />
 
+**After complete installation of 2004 packages, click on 'Reboot' option**
+
+<img width="644" height="483" alt="image" src="https://github.com/user-attachments/assets/920263b9-6364-4b8d-94ed-e131ade54633" />
+
+**After rebooting Screen will appear as shown below, click on 'LICENSE INFORMATION'**
+
+<img width="634" height="490" alt="image" src="https://github.com/user-attachments/assets/1e927269-c998-41d8-97c5-b8b416743eab" />
+
+ 
+<img width="634" height="490" alt="image" src="https://github.com/user-attachments/assets/1d75af19-f0de-402b-b258-626dde8b9070" />
+
 
 
