@@ -71,7 +71,8 @@
 <img width="661" height="500" alt="image" src="https://github.com/user-attachments/assets/15770804-b275-4164-ae85-76f34db982f0" />
 
 ### **Now click on 'FINISH CONFIGURATION'.**
-<img width="634" height="490" alt="image" src="https://github.com/user-attachments/assets/d5d72156-e280-4339-8ab6-25af84853e96" />
+
+
 
 
 
