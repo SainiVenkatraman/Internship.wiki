@@ -18,7 +18,7 @@
 <img width="552" height="433" alt="image" src="https://github.com/user-attachments/assets/a5746caf-c129-4625-b054-3be5d92a028b" />
 
 ### **Now Select your location to set your time zone(as of now it is kolkata,Aisa)
-### and click on 'Done'.**
+### and click on 'Done'**.
 
 <img width="664" height="489" alt="image" src="https://github.com/user-attachments/assets/c87fabd9-bfad-4efe-be4e-98e1a750a6fd" />
 
