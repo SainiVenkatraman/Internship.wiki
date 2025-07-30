@@ -73,17 +73,8 @@ and click on 'Done'.**
 
 <img width="661" height="500" alt="image" src="https://github.com/user-attachments/assets/15770804-b275-4164-ae85-76f34db982f0" />
 
-<img width="630" height="461" alt="image" src="https://github.com/user-attachments/assets/89c518f4-f5cd-4175-88f7-21860294bcc4" />
+**Now click on 'FINISH CONFIGURATION'.**
 
-
-Now click on 'FINISH CONFIGURATION'.
-
-<img width="672" height="501" alt="image" src="https://github.com/user-attachments/assets/ff56b9bc-37e7-4795-a938-ad7e86bd4a21" />
-
-<img width="720" height="542" alt="image" src="https://github.com/user-attachments/assets/ba1e5f6d-57e2-4894-88c2-8c2e4ec49703" />
-<img width="698" height="519" alt="image" src="https://github.com/user-attachments/assets/b87aedb7-94ed-4a28-991f-3195a4e0ebd6" />
-<img width="719" height="446" alt="image" src="https://github.com/user-attachments/assets/b0fa1d72-d456-4dc4-9b4f-8977fb4cb6ac" />
-<img width="689" height="509" alt="image" src="https://github.com/user-attachments/assets/4f596728-f0d3-4a32-bbe1-998591eead89" />
 
 
 
