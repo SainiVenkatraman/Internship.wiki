@@ -1,5 +1,6 @@
 ### **After the complete installation of OEL (Oracle Enterprise Linux) 7.9**
 ### **Go to ‘Devices’ and select ‘Insert Guest Additions CD images’**
+![18675](https://github.com/user-attachments/assets/4fcee2f9-ae8f-442c-9793-ebcd2dba7899)
 
 ### **Click on ‘Run'**
 
