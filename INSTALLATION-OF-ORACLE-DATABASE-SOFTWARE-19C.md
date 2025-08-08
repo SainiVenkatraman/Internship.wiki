@@ -41,5 +41,4 @@ https://oracle-base.com/articles/19c/oracle-db-19c-installation-on-oracle-linux-
 
 ### **Set the password for the “oracle” user.**
 
-### **Set secure Linux to “permissive” by editing the "/etc/selinux/config " file,
-making sure the SELINUX flag isset as follows.**
+### **Set secure Linux to “permissive” by editing the "/etc/selinux/config " file, making sure the SELINUX flag isset as follows.**
