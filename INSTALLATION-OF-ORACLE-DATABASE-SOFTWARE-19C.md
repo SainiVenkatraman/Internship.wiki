@@ -50,3 +50,41 @@ https://oracle-base.com/articles/19c/oracle-db-19c-installation-on-oracle-linux-
 ### **• Copy the LINUX.X64_193999_db_home.zip file to the destined locationas given below.**
 
 ### **• As well as change the ownership and mod for directory ‘/u01’ and ‘/u02’.**
+
+### **Now switch the user from ‘root’ to ‘oracle’ and unzip the .zip file that is copied in the new location.**
+
+### **Now run the Run Installer file : “ ./runInstaller ”**
+
+### **Select on: ‘Setup software only’. Click Next**
+
+### **Select “Single instance database installation” option and click Next.**
+
+### **Select ‘Enterprise Edition’ & Click on Next.**
+
+### **Click on Next.**
+
+### **Click on Next again.**
+
+### **Click on Next again.**
+
+### **Check ‘Automatically run configuration scripts’ and provide the password for ‘root’ user .Click Next.**
+
+### **Check IGNORE ALL & Click on Next.**
+
+### **Click on ‘Yes’.**
+
+### **Click INSTALL.**
+
+### **Now the following screen will appear & it will take time to install the  software.**
+
+### **Click on ‘Yes’.**
+
+### **Now select ‘CLOSE’.**
+
+### **Run the following highlighted scripts as shown below .**
+
+**• Open a New Terminal**
+
+**• Login as ROOT user**
+
+**• Run the scripts**
