@@ -74,26 +74,27 @@
 
 <img width="672" height="501" alt="image" src="https://github.com/user-attachments/assets/2067b462-e98c-491e-8fe8-285b85e50433" />
 
-Click on 'Next'.
+### **Click on 'Next'.**
 
 <img width="630" height="461" alt="image" src="https://github.com/user-attachments/assets/951eefe8-f4d0-467d-9ad4-ebba72780981" />
 
-Select the time
+### **Select the time zone(as of now kolkata,India). Click on 'Next'. **
 <img width="630" height="491" alt="image" src="https://github.com/user-attachments/assets/e6697334-01c3-48cc-8ec0-af7aaf7a72fa" />
 
-Click on Skip
+### **Click on 'Skip'.**
 
 <img width="720" height="542" alt="image" src="https://github.com/user-attachments/assets/b771a1a5-d1ea-4272-af9f-59b16a30d598" />
 
-Provide username for
+### **Provide username for Administrative Account. Click on 'Next'.**
 
 <img width="698" height="519" alt="image" src="https://github.com/user-attachments/assets/429885f2-15b1-4609-afc2-218f16fbebe4" />
 
-Set the Password
+### **Set the Password for your Administrative Account and click on 'Next'.**
 
 <img width="719" height="446" alt="image" src="https://github.com/user-attachments/assets/e05361c6-9e5b-4039-abb1-37ec837de1cb" />
 
-Now OEL(Oracle Enterprise Linux)
+### **Now OEL(Oracle Enterprise Linux) Installation is done.**
+### **Click on 'Start Using Oracle Linux Server' to continue.**
 
 <img width="689" height="509" alt="image" src="https://github.com/user-attachments/assets/f03d9682-baf8-4e8d-95e1-655caa46b544" />
 
