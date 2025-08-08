@@ -8,9 +8,13 @@
 ### **To create a VM (Virtual Machine)**
 
 **• Click on the ‘New’ icon present at the top of the virtual box interface.**
+
 **• Give a name of the machine**
+
 **• Select Type as: Linux**
+
 **• Select version as: - ORACLE 64 bit**
+
 **and click Next as shown below:**
  
 <img width="450" height="426" alt="image" src="https://github.com/user-attachments/assets/54b3ab4f-7819-44d7-bbb7-c9a5b9f8ac03" />
