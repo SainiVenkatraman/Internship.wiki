@@ -47,7 +47,7 @@ https://oracle-base.com/articles/19c/oracle-db-19c-installation-on-oracle-linux-
 
 ### **Use command to select the location of the software: ‘ df -h ’**
 
-### **• Copy the LINUX.X64_193999_db_home.zip file to the destined locationas given below.**
+### **• Copy the LINUX.X64_193999_db_home.zip file to the destined location as given below.**
 
 ### **• As well as change the ownership and mod for directory ‘/u01’ and ‘/u02’.**
 
