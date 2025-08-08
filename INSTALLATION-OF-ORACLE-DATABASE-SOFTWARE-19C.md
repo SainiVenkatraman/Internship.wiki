@@ -12,3 +12,14 @@
 **• Choose ‘bidirectional’ option in ‘shared clipboard’ segment.**
 
 ### **Now open a terminal and restart your machine.**
+
+**init 6 – For rebooting your VM**
+
+**init 0 – For Shutting down your VM**
+
+### **Now login to your machine and:**
+
+### **Get to the ‘Devices’ menu again** 
+
+**• Choose ‘Shared folders settings’ in the ‘Shared Folders’ option.**
+
