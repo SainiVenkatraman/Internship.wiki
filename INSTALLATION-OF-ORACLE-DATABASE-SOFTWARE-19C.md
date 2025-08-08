@@ -10,3 +10,5 @@
 **• Choose ‘bidirectional’ option in ‘drag and drop’ segment.**
 
 **• Choose ‘bidirectional’ option in ‘shared clipboard’ segment.**
+
+### **Now open a terminal and restart your machine.**
