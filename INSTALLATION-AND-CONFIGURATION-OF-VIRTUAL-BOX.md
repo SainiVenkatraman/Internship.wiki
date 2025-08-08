@@ -4,3 +4,21 @@
 ### **Choose ‘Windows hosts’ option and download the virtual box.**
 ### **Install the downloaded software into your system.**
 <img width="467" height="442" alt="image" src="https://github.com/user-attachments/assets/672b3382-1491-4ac6-a709-c281f25aa6ce" />
+
+### **To create a VM (Virtual Machine)**
+
+**• Click on the ‘New’ icon present at the top of the virtual box interface.**
+**• Give a name of the machine**
+**• Select Type as: Linux**
+**• Select version as: - ORACLE 64 bit**
+**and click Next as shown below:**
+ 
+<img width="450" height="426" alt="image" src="https://github.com/user-attachments/assets/54b3ab4f-7819-44d7-bbb7-c9a5b9f8ac03" />
+
+
+<img width="526" height="496" alt="image" src="https://github.com/user-attachments/assets/1cd8e825-61f2-4748-8f3f-ff805a8fa3b6" />
+
+
+<img width="486" height="418" alt="image" src="https://github.com/user-attachments/assets/a61b28b4-2826-42a6-a181-22bbee095ee7" />
+
+<img width="511" height="522" alt="image" src="https://github.com/user-attachments/assets/556e6de3-7ca7-4b27-bd35-05c8f8c9529b" />
