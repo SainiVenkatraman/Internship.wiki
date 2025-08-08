@@ -1,6 +1,5 @@
 ### **After the complete installation of OEL (Oracle Enterprise Linux) 7.9**
 ### **Go to ‘Devices’ and select ‘Insert Guest Additions CD images’**
-![18675](https://github.com/user-attachments/assets/4fcee2f9-ae8f-442c-9793-ebcd2dba7899)
 
 ### **Click on ‘Run'**
 
@@ -23,4 +22,20 @@
 ### **Get to the ‘Devices’ menu again** 
 
 **• Choose ‘Shared folders settings’ in the ‘Shared Folders’ option.**
+
+### **Now click on ‘+folder’ Icon.**
+
+### **Select the software from the location and check on**
+
+### **AUTOMOUNT & MAKE PERMANENT**
+
+### **Enable the wired for internet connectivity.**
+
+### **Login with “root” user.**
+
+### **Now check the connection by using ‘ping google.com’**
+
+### **Open the link given below and find the command as shown below**
+
+https://oracle-base.com/articles/19c/oracle-db-19c-installation-on-oracle-linux-7
 
